@@ -1,0 +1,22 @@
+{
+  "ultimo_nombre": "Escenario con Voz",
+  "ultimas_reglas": [
+    "si es de día entonces voy a trabajar",
+    "sí voy a trabajar y no llueve entonces Salgo temprano",
+    "Es de día",
+    "no llueve"
+  ],
+  "escenarios": {
+    "Caso del Video (Día y Trabajo)": [
+      "Si es de día, entonces voy a trabajar",
+      "Si llueve, entonces no voy a trabajar",
+      "Es de día"
+    ],
+    "Cadena de Deducción (Clima y Salida)": [
+      "Si llueve, entonces se moja el piso",
+      "Si se moja el piso y no tengo paraguas, entonces me mojo",
+      "Llueve",
+      "No tengo paraguas"
+    ]
+  }
+}
